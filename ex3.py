@@ -6,7 +6,7 @@ model = YOLO("best260408.pt")
 count=0
 path=r".\ex1-26.png"
 print(model.names)
-results = model(path, conf=0.1, imgsz=1536)
+results = model(path, conf=0.635)
 
 img = results[0].orig_img
 

@@ -5,7 +5,7 @@ import torch
 model = YOLO("yolov8n.pt")
 count=0
 path=r".\ex2-26.png"
-results = model(path,conf=0.215)
+results = model(path,conf=0.15)
 # 1人目のキーポイント(x,y)を獲得する．
 # 2人目はresults[0].keypoints.xy[1]に格納されている．
 img = results[0].orig_img
